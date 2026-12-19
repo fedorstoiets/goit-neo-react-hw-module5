@@ -1,0 +1,60 @@
+.header {
+  background: #182832;
+  color: #fff;
+}
+
+.inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  width: min(100% - 48px, 1180px);
+  min-height: 76px;
+  margin: 0 auto;
+  padding: 12px 0;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: 750;
+  letter-spacing: -0.035em;
+}
+
+.nav {
+  display: flex;
+  gap: 8px;
+}
+
+.link {
+  padding: 10px 16px;
+  border-radius: 7px;
+  text-decoration: none;
+  color: #d0dadd;
+  font-weight: 600;
+}
+
+.link:hover {
+  background: #2e424b;
+}
+
+.active {
+  background: #d2e8de;
+  color: #193e34;
+}
+
+@media (max-width: 600px) {
+  .inner {
+    width: calc(100% - 28px);
+    gap: 8px;
+  }
+
+  .brand {
+    font-size: 18px;
+  }
+
+  .link {
+    padding: 9px 12px;
+    font-size: 14px;
+  }
+}

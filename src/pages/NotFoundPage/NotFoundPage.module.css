@@ -1,0 +1,25 @@
+.page {
+  text-align: center;
+  padding: 60px 12px;
+}
+
+.page h1 {
+  margin: 0;
+  font-size: clamp(30px, 6vw, 46px);
+  letter-spacing: -0.04em;
+}
+
+.page p {
+  margin: 12px 0 24px;
+  color: #586e64;
+}
+
+.page a {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #286655;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 650;
+}

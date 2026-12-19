@@ -1,0 +1,44 @@
+.loading,
+.error,
+.empty {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 9px;
+  line-height: 1.5;
+}
+
+.loading,
+.empty {
+  color: #526962;
+  background: #eaf0ec;
+}
+
+.error {
+  color: #8c3b32;
+  background: #fff1ee;
+  border: 1px solid #e6c8c1;
+}
+
+.spinner {
+  width: 21px;
+  height: 21px;
+  flex: 0 0 21px;
+  border: 2px solid #b2c8c0;
+  border-top-color: #2b7663;
+  border-radius: 50%;
+  animation: spin 700ms linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner {
+    animation: none;
+  }
+}

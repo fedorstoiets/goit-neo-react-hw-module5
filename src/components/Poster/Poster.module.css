@@ -1,0 +1,27 @@
+.poster {
+  display: grid;
+  aspect-ratio: 2 / 3;
+  place-items: center;
+  overflow: hidden;
+  background: #e0e7e3;
+  border-radius: 8px;
+}
+
+.poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.poster img[hidden],
+.placeholder[hidden] {
+  display: none;
+}
+
+.placeholder {
+  padding: 12px;
+  color: #53685f;
+  font-size: 13px;
+  text-align: center;
+  line-height: 1.5;
+}
