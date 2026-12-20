@@ -1,6 +1,4 @@
-# React Homework — Module 5: Routing
-
-GoIT Neoversity • Topic 10: Routing
+# Тема 10. Маршрутизація. Домашня робота
 
 **Movie Finder** is a responsive React application for discovering trending
 movies, searching by title, and viewing detailed movie information using the
@@ -11,7 +9,6 @@ asynchronous data fetching with Axios, and route-level code splitting.
 
 - [GitHub repository](https://github.com/fedorstoiets/goit-neo-react-hw-module5)
 - [Live application on Vercel](https://goit-neo-react-hw-module5-lime-nine.vercel.app/)
-- [Download the latest repository ZIP](https://github.com/fedorstoiets/goit-neo-react-hw-module5/archive/refs/heads/main.zip)
 
 ## Implemented functionality
 
